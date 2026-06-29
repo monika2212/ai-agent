@@ -1,0 +1,6 @@
+.env/
+*.env
+*.pyc
+/memory.cpython-314.pyc
+/prompts.cpython-314.pyc
+/tools.cpython-314.pyc

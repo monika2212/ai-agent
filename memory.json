@@ -1,0 +1,362 @@
+[
+  {
+    "role": "user",
+    "content": "2+3"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "The user asks \"2+3\". We need to use the calculator tool due to arithmetic. Use calculator with a=2, b=3, operation add.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_65422EC48FD34E4AB027B40F",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":2,\"b\":3,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "The user asks \"2+3\". We need to use the calculator tool due to arithmetic. Use calculator with a=2, b=3, operation add.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_65422EC48FD34E4AB027B40F",
+    "name": "calculator",
+    "content": "5"
+  },
+  {
+    "role": "assistant",
+    "content": "2\u202f+\u202f3 = **5**",
+    "refusal": null,
+    "reasoning": "User input \"2+3\". The assistant used the calculator. The result is 5. Need to respond.",
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User input \"2+3\". The assistant used the calculator. The result is 5. Need to respond.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "what is 15+3"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "The user asks arithmetic 15+3. Should use calculator tool.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_0CB0B4166CE540E3B84ED60B",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":15,\"b\":3,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "The user asks arithmetic 15+3. Should use calculator tool.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_0CB0B4166CE540E3B84ED60B",
+    "name": "calculator",
+    "content": "18"
+  },
+  {
+    "role": "assistant",
+    "content": "15\u202f+\u202f3 = **18**",
+    "refusal": null,
+    "reasoning": null
+  },
+  {
+    "role": "user",
+    "content": "what is 15 plus 3"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "User asked: \"what is 15 plus 3\". Should answer 18. Use math. Let's use calculator tool.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_CE0CE434E9084971A3DD7DAD",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":15,\"b\":3,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User asked: \"what is 15 plus 3\". Should answer 18. Use math. Let's use calculator tool.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_CE0CE434E9084971A3DD7DAD",
+    "name": "calculator",
+    "content": "18"
+  },
+  {
+    "role": "assistant",
+    "content": "15\u202fplus\u202f3 is **18**",
+    "refusal": null,
+    "reasoning": null
+  },
+  {
+    "role": "user",
+    "content": "what is i div 15 by three"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "User: \"what is i div 15 by three\". They likely mean \"divide 15 by three\". Provide answer 5. Use calculator tool.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_83416A042F184C79962E313F",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":15,\"b\":3,\"operation\":\"div\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User: \"what is i div 15 by three\". They likely mean \"divide 15 by three\". Provide answer 5. Use calculator tool.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_83416A042F184C79962E313F",
+    "name": "calculator",
+    "content": "5.0"
+  },
+  {
+    "role": "assistant",
+    "content": "Dividing\u202f15\u202fby\u202f3 equals **5**.",
+    "refusal": null,
+    "reasoning": "User: \"what is i div 15 by three\". They likely mean \"divide 15 by 3\". They spelled \"i\" maybe a typo. So answer: 5.0. Provide simple.",
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User: \"what is i div 15 by three\". They likely mean \"divide 15 by 3\". They spelled \"i\" maybe a typo. So answer: 5.0. Provide simple.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "what is 13 added with 1000"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "User: \"what is 13 added with 1000\". Need addition. Compute 13+1000 = 1013. Use calculator tool.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_B61669DE30DF44989A7E9259",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":13,\"b\":1000,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User: \"what is 13 added with 1000\". Need addition. Compute 13+1000 = 1013. Use calculator tool.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_B61669DE30DF44989A7E9259",
+    "name": "calculator",
+    "content": "1013"
+  },
+  {
+    "role": "assistant",
+    "content": "13 plus 1000 equals **1013**.",
+    "refusal": null,
+    "reasoning": null
+  },
+  {
+    "role": "user",
+    "content": "what is 5+3"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "User asking \u201cwhat is 5+3\u201d. Simple addition. Use calculator tool.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_11D8A682A5C54DE1BE022118",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":5,\"b\":3,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User asking \u201cwhat is 5+3\u201d. Simple addition. Use calculator tool.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_11D8A682A5C54DE1BE022118",
+    "name": "calculator",
+    "content": "8"
+  },
+  {
+    "role": "assistant",
+    "content": "5\u202f+\u202f3 = **8**.",
+    "refusal": null,
+    "reasoning": null
+  },
+  {
+    "role": "user",
+    "content": "what will be the answer if i plus 5 with 10"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "User asks: \"what will be the answer if i plus 5 with 10\". That's 5+10=15. Use calculator.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "call_86C20D71CBD0416AB399D62F",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":5,\"b\":10,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User asks: \"what will be the answer if i plus 5 with 10\". That's 5+10=15. Use calculator.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_86C20D71CBD0416AB399D62F",
+    "name": "calculator",
+    "content": "15"
+  },
+  {
+    "role": "assistant",
+    "content": "Adding 5 to 10 gives **15**.",
+    "refusal": null,
+    "reasoning": "The user asks: \"what will be the answer if i plus 5 with 10\" which presumably means 5+10 = 15. So answer is 15. Use simple language.",
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "The user asks: \"what will be the answer if i plus 5 with 10\" which presumably means 5+10 = 15. So answer is 15. Use simple language.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "user",
+    "content": "3+5"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "refusal": null,
+    "reasoning": "Need to add 3 and 5. Use calculator.",
+    "tool_calls": [
+      {
+        "type": "function",
+        "index": 0,
+        "id": "chatcmpl-tool-83ab912628fb508d",
+        "function": {
+          "name": "calculator",
+          "arguments": "{\"a\":3,\"b\":5,\"operation\":\"add\"}"
+        }
+      }
+    ],
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "Need to add 3 and 5. Use calculator.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "chatcmpl-tool-83ab912628fb508d",
+    "name": "calculator",
+    "content": "8"
+  },
+  {
+    "role": "assistant",
+    "content": "3\u202f+\u202f5 = **8**.",
+    "refusal": null,
+    "reasoning": "User says \"3+5\". That's addition. We should return 8. Follow instructions: just answer simply.",
+    "reasoning_details": [
+      {
+        "type": "reasoning.text",
+        "text": "User says \"3+5\". That's addition. We should return 8. Follow instructions: just answer simply.",
+        "format": "unknown",
+        "index": 0
+      }
+    ]
+  }
+]
